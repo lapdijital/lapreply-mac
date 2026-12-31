@@ -6,11 +6,11 @@
 
 Müşteri mesajlarınız Mac'inizde ve iPhone'unuzda.
 
-<a href="https://github.com/lapdijital/lapreply-mac/releases/latest/download/LapReply-Apple-cipli.dmg"><img src="mac-apple.png" height="44" alt="Apple çipli Mac için indir"></a>
+<a href="https://github.com/lapdijital/lapreply-mac/releases/latest/download/LapReply-Apple-cipli.dmg"><img src="mac-apple.png" height="40" alt="Apple çipli Mac için indir"></a>
 &nbsp;
-<a href="https://github.com/lapdijital/lapreply-mac/releases/latest/download/LapReply-Intel.dmg"><img src="mac-intel.png" height="44" alt="Intel Mac için indir"></a>
+<a href="https://github.com/lapdijital/lapreply-mac/releases/latest/download/LapReply-Intel.dmg"><img src="mac-intel.png" height="40" alt="Intel Mac için indir"></a>
 &nbsp;
-<a href="https://apps.apple.com/tr/app/lapreply/id6849595834"><img src="app-store.svg" height="44" alt="App Store'dan indirin"></a>
+<a href="https://apps.apple.com/tr/app/lapreply/id6849595834"><img src="app-store.svg" height="40" alt="App Store'dan indirin"></a>
 
 </div>
 
